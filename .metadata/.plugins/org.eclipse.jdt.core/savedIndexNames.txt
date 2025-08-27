@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\swank\Downloads\SEMANA2\SEMANA2\.metadata\.plugins\org.eclipse.jdt.core
+2919151238.index
+1865797976.index
+3901424146.index
+77340130.index
+1904366504.index
